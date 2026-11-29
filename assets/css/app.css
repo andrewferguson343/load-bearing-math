@@ -159,7 +159,7 @@ h1, h2, h3 {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: color-mix(in oklch, var(--color-base-100) 92%, transparent);
+  background: color-mix(in srgb, var(--color-base-100) 92%, transparent);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--color-base-300);
 }
@@ -212,7 +212,7 @@ h1, h2, h3 {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: color-mix(in oklch, var(--color-base-content) 72%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 72%, transparent);
   text-decoration: none;
   padding: 0.5rem 0.85rem;
   border-radius: var(--radius-field);
@@ -368,7 +368,7 @@ h1, h2, h3 {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: color-mix(in oklch, var(--color-base-content) 72%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 72%, transparent);
 }
 
 @media (max-width: 720px) {
@@ -462,7 +462,7 @@ h1, h2, h3 {
 .lbm-hero-lede {
   font-size: 1.05rem;
   line-height: 1.7;
-  color: color-mix(in oklch, var(--color-base-content) 75%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 75%, transparent);
 }
 
 .lbm-topic-index {
@@ -495,7 +495,7 @@ h1, h2, h3 {
   font-size: 1rem;
   font-weight: 600;
   min-width: 1.6rem;
-  color: color-mix(in oklch, var(--color-base-content) 65%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 65%, transparent);
 }
 
 .lbm-topic-entry-body {
@@ -549,7 +549,7 @@ h1, h2, h3 {
   margin: 1rem auto 0;
   text-align: right;
   font-size: 0.8rem;
-  color: color-mix(in oklch, var(--color-base-content) 72%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 72%, transparent);
   text-decoration: none;
 }
 
@@ -559,7 +559,7 @@ h1, h2, h3 {
   max-width: 720px;
   margin: 2rem auto 0;
   text-align: center;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 /* ======================================================================
@@ -606,13 +606,13 @@ h1, h2, h3 {
 .lbm-landing-heading-tagline {
   margin-top: 0.25rem;
   font-size: 0.95rem;
-  color: color-mix(in oklch, var(--color-base-content) 75%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 75%, transparent);
 }
 
 .lbm-landing-heading-link {
   font-size: 0.85rem;
   text-decoration: none;
-  color: color-mix(in oklch, var(--color-base-content) 75%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 75%, transparent);
   transition: color 0.2s ease;
 }
 
@@ -626,7 +626,7 @@ h1, h2, h3 {
   letter-spacing: 0.08em;
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
-  background: color-mix(in oklch, var(--color-primary) 18%, transparent);
+  background: color-mix(in srgb, var(--color-primary) 18%, transparent);
   color: var(--color-base-content);
 }
 
@@ -652,7 +652,7 @@ a.lbm-collection-card:hover,
 a.lbm-point-load-card:hover {
   border-color: var(--color-primary);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px -12px color-mix(in oklch, var(--color-primary) 45%, transparent);
+  box-shadow: 0 8px 24px -12px color-mix(in srgb, var(--color-primary) 45%, transparent);
 }
 
 a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
@@ -660,7 +660,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
 .lbm-featured-card {
   padding: 2rem;
   background:
-    radial-gradient(circle at 100% 0%, color-mix(in oklch, var(--color-primary) 16%, transparent), transparent 60%),
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--color-primary) 16%, transparent), transparent 60%),
     var(--color-base-200);
 }
 
@@ -671,7 +671,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
   align-items: center;
   gap: 0.6rem;
   font-size: 0.8rem;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 .lbm-featured-title {
@@ -710,7 +710,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
 .lbm-point-load-summary {
   font-size: 0.9rem;
   line-height: 1.6;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 .lbm-collection-grid {
@@ -738,7 +738,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
   padding-top: 0.5rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 .lbm-point-load-strip {
@@ -766,7 +766,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
   border: 1px dashed var(--color-warning);
   border-radius: var(--radius-box);
   font-size: 0.85rem;
-  color: color-mix(in oklch, var(--color-base-content) 80%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 80%, transparent);
 }
 
 .lbm-foundation-step {
@@ -802,7 +802,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
 
 .lbm-site-footer a,
 .lbm-site-footer button {
-  color: color-mix(in oklch, var(--color-base-content) 75%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 75%, transparent);
   text-decoration: none;
   background: none;
   border: none;
@@ -829,7 +829,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
   margin-top: 4rem;
   text-align: center;
   font-size: 0.8rem;
-  color: color-mix(in oklch, var(--color-base-content) 60%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 60%, transparent);
 }
 
 .lbm-topic-end-note p { margin: 0; }
@@ -885,7 +885,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
 .lbm-privacy-updated,
 .lbm-inquiry-privacy {
   font-size: 0.85rem;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 .lbm-inquiry-privacy { margin-top: 0.75rem; }
@@ -918,7 +918,7 @@ a.lbm-featured-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem
   padding: 1.25rem 1.5rem;
   border-radius: var(--radius-box);
   background: color-mix(in oklch, var(--color-primary) 8%, var(--color-base-100));
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 /* ======================================================================
@@ -961,7 +961,7 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
 
 .lbm-services-intro {
   margin: -0.5rem 0 1.25rem;
-  color: color-mix(in oklch, var(--color-base-content) 75%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 75%, transparent);
 }
 
 .lbm-offering-grid {
@@ -985,13 +985,13 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
 .lbm-offering-card:hover {
   border-color: var(--color-primary);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px -12px color-mix(in oklch, var(--color-primary) 45%, transparent);
+  box-shadow: 0 8px 24px -12px color-mix(in srgb, var(--color-primary) 45%, transparent);
 }
 
 .lbm-offering-card--highlighted {
   border: 2px solid var(--color-primary);
   background:
-    radial-gradient(circle at 100% 0%, color-mix(in oklch, var(--color-primary) 16%, transparent), transparent 60%),
+    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--color-primary) 16%, transparent), transparent 60%),
     var(--color-base-200);
 }
 
@@ -1010,7 +1010,7 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
   margin-top: -0.25rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 .lbm-offering-price {
@@ -1028,13 +1028,13 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
 
 .lbm-offering-price-note {
   font-size: 0.85rem;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 .lbm-offering-description {
   font-size: 0.9rem;
   line-height: 1.6;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 .lbm-offering-includes {
@@ -1169,9 +1169,9 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
 }
 
 /* Type badges (Layouts.type_badge): filled, one tint per kind. Subject tags below are outlined. */
-.lbm-type-badge--series { background: color-mix(in oklch, var(--color-primary) 18%, transparent); }
-.lbm-type-badge--foundation { background: color-mix(in oklch, var(--color-secondary) 28%, transparent); }
-.lbm-type-badge--point_load { background: color-mix(in oklch, var(--color-accent) 24%, transparent); }
+.lbm-type-badge--series { background: color-mix(in srgb, var(--color-primary) 18%, transparent); }
+.lbm-type-badge--foundation { background: color-mix(in srgb, var(--color-secondary) 28%, transparent); }
+.lbm-type-badge--point_load { background: color-mix(in srgb, var(--color-accent) 24%, transparent); }
 
 .lbm-topic-entry-badges {
   display: flex;
@@ -1207,7 +1207,7 @@ a.lbm-path-card:hover .lbm-topic-entry-arrow { transform: translateX(0.25rem); }
   border: 1px solid var(--color-base-300);
   font-size: 0.72rem;
   font-weight: 600;
-  color: color-mix(in oklch, var(--color-base-content) 80%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 80%, transparent);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -1235,7 +1235,7 @@ a.lbm-tag-chip:hover {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 /* Browse controls under the Topics / Articles hero: a segmented control for the topic kind,
@@ -1269,7 +1269,7 @@ a.lbm-tag-chip:hover {
   font-weight: 600;
   white-space: nowrap;
   text-decoration: none;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
   transition: color 0.2s ease, background-color 0.2s ease;
 }
 
@@ -1302,7 +1302,7 @@ a.lbm-tag-chip:hover {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
   margin-bottom: 0.5rem;
 }
 
@@ -1313,7 +1313,7 @@ a.lbm-tag-chip:hover {
   padding: 0.4rem 0;
   font-size: 0.85rem;
   text-decoration: none;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
   transition: color 0.2s ease;
 }
 
@@ -1325,7 +1325,7 @@ a.lbm-tag-chip:hover {
   font-family: var(--font-mono);
   font-size: 0.7rem;
   min-width: 1.2rem;
-  color: color-mix(in oklch, var(--color-base-content) 65%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 65%, transparent);
 }
 
 .lbm-toc-item--active {
@@ -1342,7 +1342,7 @@ a.lbm-tag-chip:hover {
 }
 
 .lbm-toc-item--upcoming:hover {
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 .lbm-toc-tag {
@@ -1351,7 +1351,7 @@ a.lbm-tag-chip:hover {
   font-size: 0.6rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: color-mix(in oklch, var(--color-base-content) 65%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 65%, transparent);
 }
 
 .lbm-toc-sublist {
@@ -1363,7 +1363,7 @@ a.lbm-tag-chip:hover {
 
 .lbm-toc-subitem {
   font-size: 0.75rem;
-  color: color-mix(in oklch, var(--color-base-content) 67%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 67%, transparent);
   text-decoration: none;
   padding: 0.2rem 0;
   transition: color 0.2s ease;
@@ -1398,7 +1398,7 @@ a.lbm-tag-chip:hover {
 .lbm-prose p {
   font-size: 1rem;
   line-height: 1.75;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
   margin-bottom: 1rem;
 }
 
@@ -1412,7 +1412,7 @@ a.lbm-tag-chip:hover {
 
 .lbm-prose li {
   line-height: 1.6;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 .lbm-lesson-footer {
@@ -1436,12 +1436,12 @@ a.lbm-tag-chip:hover {
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: color-mix(in oklch, var(--color-base-content) 65%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 65%, transparent);
 }
 
 .lbm-lesson-footer-title {
   font-size: 0.95rem;
-  color: color-mix(in oklch, var(--color-base-content) 70%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 70%, transparent);
 }
 
 /* ======================================================================
@@ -1580,7 +1580,7 @@ a.lbm-tag-chip:hover {
 .lbm-modal-body {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: color-mix(in oklch, var(--color-base-content) 85%, transparent);
+  color: color-mix(in srgb, var(--color-base-content) 85%, transparent);
 }
 
 .lbm-modal-body :is(h1, h2, h3) {
@@ -1600,8 +1600,8 @@ a.lbm-tag-chip:hover {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  --stats-muted: color-mix(in oklch, var(--color-base-content) 62%, transparent);
-  --stats-line: color-mix(in oklch, var(--color-base-content) 12%, transparent);
+  --stats-muted: color-mix(in srgb, var(--color-base-content) 62%, transparent);
+  --stats-line: color-mix(in srgb, var(--color-base-content) 12%, transparent);
 }
 
 .lbm-stats-title {
@@ -1804,7 +1804,7 @@ a.lbm-tag-chip:hover {
 .lbm-stats-rank-bar {
   position: absolute;
   inset: 0 auto 0 0;
-  background: color-mix(in oklch, var(--color-primary) 22%, transparent);
+  background: color-mix(in srgb, var(--color-primary) 22%, transparent);
   border-radius: 8px;
 }
 
